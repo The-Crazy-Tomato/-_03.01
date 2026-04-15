@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Новости - Заринский политехнический техникум</title>
+    <style>
+        /* ===== css переменные (цвета) ===== */
+        :root {
+            --bg-color: #fcfbf4;
+            --green-accent: #88b3a0;
+            --dark-blue: #4a4e69;
+            --text-color: #333;
+            --white: #ffffff;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        a { text-decoration: none; color: inherit; }
+        
+        /* ===== шапка и навигация ===== */
+        header {
+            background-color: var(--bg-color);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            border-bottom: 1px solid #e0ddd0;
+        }
+        .nav-bar {
+            background-color: var(--green-accent);
+            border-radius: 20px;
+            padding: 10px 30px;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .nav-bar a {
+            color: var(--white);
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 5px 10px;
+        }
+        .nav-bar a:hover { text-decoration: underline; }
+        .nav-bar a.active {
+            background-color: var(--dark-blue);
+            border-radius: 15px;
+        }
+
+        /* ===== контейнер ===== */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* ===== заголовок страницы ===== */
+        .page-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .page-title h1 {
+            display: inline-block;
+            background-color: var(--dark-blue);
+            color: var(--white);
+            padding: 15px 60px;
+            border-radius: 25px;
+            font-size: 2rem;
+        }
+
+        /* ===== сетка новостей ===== */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+        .news-card {
+            background-color: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .news-card:hover { transform: translateY(-5px); }
+        .news-image {
+            width: 100%;
+            height: 220px;
+            overflow: hidden;
+        }
+        .news-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        .news-card:hover .news-image img { transform: scale(1.05); }
+        .news-content { padding: 25px; }
+        .news-date { color: var(--green-accent); font-weight: 600; margin-bottom: 10px; font-size: 0.9rem; }
+        .news-title { color: var(--dark-blue); font-size: 1.3rem; margin-bottom: 15px; }
+        .news-excerpt { color: var(--text-color); margin-bottom: 0; line-height: 1.6; }
+
+        /* ===== подвал ===== */
+        footer {
+            background-color: var(--dark-blue);
+            color: var(--white);
+            padding: 40px 0 20px;
+            margin-top: 60px;
+        }
+        .footer-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .footer-section h3 { margin-bottom: 15px; color: var(--green-accent); }
+        .footer-section p, .footer-section a { margin-bottom: 8px; display: block; }
+        .footer-section a:hover { color: var(--green-accent); }
+        .footer-bottom {
+            max-width: 1100px;
+            margin: 30px auto 0;
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.2);
+        }
+
+        /* ===== адаптивность ===== */
+        @media (max-width: 1024px) {
+            .container { padding: 15px; }
+        }
+        @media (max-width: 768px) {
+            .news-grid, .footer-content {
+                grid-template-columns: 1fr;
+            }
+            .nav-bar { gap: 15px; padding: 10px 20px; }
+            .nav-bar a { font-size: 0.9rem; }
+            .page-title h1 { font-size: 1.5rem; padding: 10px 30px; }
+        }
+        @media (max-width: 480px) {
+            .news-title { font-size: 1.1rem; }
+            .news-content { padding: 18px; }
+            .news-image { height: 180px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="nav-bar">
+            <a href="index.html">главная</a>
+            <a href="specialties.html">специальности</a>
+            <a href="history.html">история</a>
+            <a href="news.html" class="active">новости</a>
+            <a href="contacts.html">контакты</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="page-title">
+            <h1>новости</h1>
+        </div>
+
+        <div class="news-grid">
+            <article class="news-card">
+                <div class="news-image"><img src="news1.jpg" alt="встреча с полицией"></div>
+                <div class="news-content">
+                    <div class="news-date">10 апреля 2024</div>
+                    <h2 class="news-title">будущее в форме</h2>
+                    <p class="news-excerpt">студенты заринского политехнического техникума обсудили службу в полиции. встреча состоялась с начальником мо мвд «заринский» полковником денисом юрьевичем слюсарем. мероприятие прошло в формате открытого диалога, где студенты смогли задать все интересующие вопросы о работе в органах внутренних дел.</p>
+                </div>
+            </article>
+            <article class="news-card">
+                <div class="news-image"><img src="news2.jfif" alt="зож"></div>
+                <div class="news-content">
+                    <div class="news-date">10 апреля 2024</div>
+                    <h2 class="news-title">знания о здоровье — в действии!</h2>
+                    <p class="news-excerpt">студенты техникума приняли участие в викторине о здоровом образе жизни "философия зож" в рамках акции "будь здоров". ребята проверили свои знания о правильном питании, спорте и вредных привычках. самые активные участники получили памятные призы.</p>
+                </div>
+            </article>
+            <article class="news-card">
+                <div class="news-image"><img src="news3.jpeg" alt="конкурс электромонтеров"></div>
+                <div class="news-content">
+                    <div class="news-date">5 апреля 2024</div>
+                    <h2 class="news-title">под напряжением</h2>
+                    <p class="news-excerpt">заринский политех провел краевой конкурс профессионального мастерства по профессии «электромонтер» среди студентов спо на площадке ао «алтай-кокс». участники демонстрировали навыки сборки электросхем, поиска неисправностей и соблюдения техники безопасности.</p>
+                </div>
+            </article>
+            <article class="news-card">
+                <div class="news-image"><img src="news4.jpeg" alt="исторические чтения"></div>
+                <div class="news-content">
+                    <div class="news-date">1 апреля 2024</div>
+                    <h2 class="news-title">подвиг народа бессмертен в веках</h2>
+                    <p class="news-excerpt">в стенах техникума состоялись iii краевые исторические чтения, посвящённые памяти героев великой отечественной войны. студенты и преподаватели представили исследовательские работы о земляках-фронтовиках и тружениках тыла.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>контакты</h3>
+                <p><strong>телефон:</strong> +7 (38595) 2-22-43</p>
+                <p>+7 (38595) 2-22-44 (приёмная комиссия)</p>
+                <p style="margin-top: 15px;"><strong>email:</strong></p>
+                <p>zpt@22edu.ru — общие вопросы</p>
+                <p>priem@zpt22.ru — вопросы поступления</p>
+            </div>
+            <div class="footer-section">
+                <h3>адрес</h3>
+                <p>алтайский край, г. заринск, ул. ленина, д. 15</p>
+                <p><strong>часы работы:</strong> пн-пт: 8:00 – 17:00</p>
+                <p style="margin-top: 15px;"><strong>навигация:</strong></p>
+                <a href="index.html">главная</a>
+                <a href="specialties.html">специальности</a>
+                <a href="history.html">история</a>
+                <a href="news.html">новости</a>
+                <a href="contacts.html">контакты</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 заринский политехнический техникум. все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
