@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>История - Заринский политехнический техникум</title>
+    <style>
+        /* ===== css переменные (цвета) ===== */
+        :root {
+            --bg-color: #fcfbf4;
+            --green-accent: #88b3a0;
+            --dark-blue: #4a4e69;
+            --text-color: #333;
+            --white: #ffffff;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        a { text-decoration: none; color: inherit; }
+        
+        /* ===== шапка и навигация ===== */
+        header {
+            background-color: var(--bg-color);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            border-bottom: 1px solid #e0ddd0;
+        }
+        .nav-bar {
+            background-color: var(--green-accent);
+            border-radius: 20px;
+            padding: 10px 30px;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .nav-bar a {
+            color: var(--white);
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 5px 10px;
+        }
+        .nav-bar a:hover { text-decoration: underline; }
+        .nav-bar a.active {
+            background-color: var(--dark-blue);
+            border-radius: 15px;
+        }
+
+        /* ===== контейнер ===== */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* ===== заголовок страницы ===== */
+        .page-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .page-title h1 {
+            display: inline-block;
+            background-color: var(--dark-blue);
+            color: var(--white);
+            padding: 15px 60px;
+            border-radius: 25px;
+            font-size: 2.2rem;
+        }
+
+        /* ===== блоки истории ===== */
+        .history-section {
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+        }
+        .history-block {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            flex-wrap: wrap;
+        }
+        .history-block:nth-child(even) { flex-direction: row-reverse; }
+        .history-content { flex: 1; }
+        .history-content h3 {
+            color: var(--dark-blue);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+        .history-content p { margin-bottom: 12px; text-align: justify; }
+        .history-image {
+            flex: 0 0 280px;
+            height: 220px;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        .history-image img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* ===== подвал ===== */
+        footer {
+            background-color: var(--dark-blue);
+            color: var(--white);
+            padding: 40px 0 20px;
+            margin-top: 60px;
+        }
+        .footer-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .footer-section h3 { margin-bottom: 15px; color: var(--green-accent); }
+        .footer-section p, .footer-section a { margin-bottom: 8px; display: block; }
+        .footer-section a:hover { color: var(--green-accent); }
+        .footer-bottom {
+            max-width: 1100px;
+            margin: 30px auto 0;
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.2);
+        }
+
+        /* ===== адаптивность ===== */
+        @media (max-width: 1024px) {
+            .container { padding: 15px; }
+        }
+        @media (max-width: 768px) {
+            .history-block, .history-block:nth-child(even) {
+                flex-direction: column;
+            }
+            .history-image {
+                flex: auto;
+                width: 100%;
+                height: 200px;
+            }
+            .nav-bar { gap: 15px; padding: 10px 20px; }
+            .nav-bar a { font-size: 0.9rem; }
+            .page-title h1 { font-size: 1.5rem; padding: 10px 30px; }
+        }
+        @media (max-width: 480px) {
+            .history-content h3 { font-size: 1.2rem; }
+            .history-content p { font-size: 0.95rem; }
+            .history-block { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="nav-bar">
+            <a href="index.html">главная</a>
+            <a href="specialties.html">специальности</a>
+            <a href="history.html" class="active">история</a>
+            <a href="news.html">новости</a>
+            <a href="contacts.html">контакты</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="page-title">
+            <h1>история</h1>
+        </div>
+
+        <div class="history-section">
+            <!-- блок 1 -->
+            <div class="history-block">
+                <div class="history-content">
+                    <h3>«это наша с тобой биография»</h3>
+                    <p>приказом государственного комитета рсфср по профессионально-техническому образованию № 399 от 14.10.1981 г. образовано кгбоу нпо пу-41. училище открыло свои двери 1 сентября 1982 г. первый набор составил 163 человека по 6 специальностям.</p>
+                    <p>с середины 1970-х годов в г.заринске началось строительство алтайского коксохимического завода. возникла потребность в квалифицированных кадрах. открытие училища позволило заложить перспективное развитие профессиональной подготовки.</p>
+                </div>
+                <div class="history-image"><img src="ist1.jpg" alt="старое здание"></div>
+            </div>
+            <!-- блок 2 -->
+            <div class="history-block">
+                <div class="history-content">
+                    <p>учащиеся училища активно участвовали в общественной жизни, занимались в кружках художественной самодеятельности, спортом, помогали труженикам села. современные студенты сохраняют преемственность, о чем свидетельствуют достижения в конкурсах профессионального мастерства.</p>
+                    <p>в 2001 году студенты стали победителями профессиональных конкурсов: отделочники безглядов денис и каркавин владимир, призерами — повара-кондитеры. в 2002 году на конкурсе сварщиков победил дупин николай, а в 2010 году — дегтярев александр.</p>
+                </div>
+                <div class="history-image"><img src="ist2.gif" alt="студенты"></div>
+            </div>
+            <!-- блок 3 -->
+            <div class="history-block">
+                <div class="history-content">
+                    <p>в 2008 году училище — обладатель гран-при конкурса социальных проектов с проектом «герой труда», награждено премией президента рф. в 2009, 2010, 2013 годах творческая группа становилась победителем конкурса «каста-ярмарка социальных инициатив».</p>
+                    <p>очерк «повесть о марине», подготовленный учащимися под руководством краевойной т.в., стал победителем краевого и федерального литературных конкурсов, материалы переданы в музей концлагеря «освенцим».</p>
+                </div>
+                <div class="history-image"><img src="ist6.jpg" alt="награды"></div>
+            </div>
+            <!-- блок 4 -->
+            <div class="history-block">
+                <div class="history-content">
+                    <p>преподаватели активно участвуют в конкурсах и конференциях. в 2003 году психолог зыбина о.в. стала лауреатом краевого конкурса «сердце отданное детям». в 2009 году брицова л.и. победила в конкурсе профмастерства среди строителей.</p>
+                    <p>в 2008 году победителями краевой нпк стали педагоги: зыбин а.м. (1 место), мязина ю.ч., погодаева н.в. (3 место). в 2012 году на ii межрегиональной конференции педагоги училища стали победителями и призерами.</p>
+                </div>
+                <div class="history-image"><img src="ist3.gif" alt="преподаватели"></div>
+            </div>
+            <!-- блок 5 -->
+            <div class="history-block">
+                <div class="history-content">
+                    <p>выпускники успешно трудятся на предприятиях города и края. более 50% сотрудников оао «алтай-кокс», зао «коксохиммонтаж алтай» — выпускники училища.</p>
+                    <p>лаговский а. — заместитель главы администрации заринска, белкин а. — президент ассоциации «водолей», голубев е. — мастер коксового цеха оао «алтай-кокс».</p>
+                </div>
+                <div class="history-image"><img src="ist4.gif" alt="выпускники"></div>
+            </div>
+            <!-- блок 6 -->
+            <div class="history-block">
+                <div class="history-content">
+                    <p>с 2004 года директором является цабербян татьяна владимировна. за 30 лет из стен учебного заведения вышло свыше десяти тысяч квалифицированных рабочих.</p>
+                    <p>на основании постановления администрации алтайского края от 01.07.2014 года № 302 училище переименовано в кгбпоу «заринский политехнический техникум».</p>
+                    <p><em>заместитель директора по увр зыбин а.м.</em></p>
+                </div>
+                <div class="history-image"><img src="ist5.gif" alt="современный техникум"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>контакты</h3>
+                <p><strong>телефон:</strong> +7 (38595) 2-22-43</p>
+                <p>+7 (38595) 2-22-44 (приёмная комиссия)</p>
+                <p style="margin-top: 15px;"><strong>email:</strong></p>
+                <p>zpt@22edu.ru — общие вопросы</p>
+                <p>priem@zpt22.ru — вопросы поступления</p>
+            </div>
+            <div class="footer-section">
+                <h3>адрес</h3>
+                <p>алтайский край, г. заринск, ул. ленина, д. 15</p>
+                <p><strong>часы работы:</strong> пн-пт: 8:00 – 17:00</p>
+                <p style="margin-top: 15px;"><strong>навигация:</strong></p>
+                <a href="index.html">главная</a>
+                <a href="specialties.html">специальности</a>
+                <a href="history.html">история</a>
+                <a href="news.html">новости</a>
+                <a href="contacts.html">контакты</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 заринский политехнический техникум. все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
