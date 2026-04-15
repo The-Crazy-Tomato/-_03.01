@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Контакты - Заринский политехнический техникум</title>
+    <style>
+        :root {
+            --bg-color: #fcfbf4;
+            --green-accent: #88b3a0;
+            --dark-blue: #4a4e69;
+            --text-color: #333;
+            --white: #ffffff;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        a { text-decoration: none; color: inherit; }
+        header {
+            background-color: var(--bg-color);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            border-bottom: 1px solid #e0ddd0;
+        }
+        .nav-bar {
+            background-color: var(--green-accent);
+            border-radius: 20px;
+            padding: 10px 30px;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .nav-bar a {
+            color: var(--white);
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 5px 10px;
+        }
+        .nav-bar a:hover { text-decoration: underline; }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .page-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .page-title h1 {
+            display: inline-block;
+            background-color: var(--dark-blue);
+            color: var(--white);
+            padding: 15px 50px;
+            border-radius: 25px;
+            font-size: 2rem;
+        }
+        .contacts-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .contacts-info {
+            background-color: #f4f1e6;
+            padding: 30px;
+            border-radius: 20px;
+        }
+        .contacts-info h2 {
+            color: var(--dark-blue);
+            margin-bottom: 20px;
+        }
+        .contacts-info p {
+            margin-bottom: 15px;
+        }
+        .map-container {
+            background-color: #f4f1e6;
+            padding: 20px;
+            border-radius: 20px;
+            min-height: 400px;
+        }
+        .map-container iframe {
+            width: 100%;
+            height: 360px;
+            border-radius: 15px;
+            border: none;
+        }
+        footer {
+            background-color: var(--dark-blue);
+            color: var(--white);
+            padding: 40px 0 20px;
+            margin-top: 60px;
+        }
+        .footer-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .footer-section h3 { margin-bottom: 15px; color: var(--green-accent); }
+        .footer-section p, .footer-section a { margin-bottom: 8px; display: block; }
+        .footer-section a:hover { color: var(--green-accent); }
+        .footer-bottom {
+            max-width: 1100px;
+            margin: 30px auto 0;
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.2);
+        }
+        @media (max-width: 768px) {
+            .contacts-grid { grid-template-columns: 1fr; }
+            .nav-bar { gap: 15px; padding: 10px 20px; }
+            .nav-bar a { font-size: 0.9rem; }
+        }
+        @media (max-width: 480px) {
+            .page-title h1 { font-size: 1.5rem; padding: 10px 30px; }
+            .map-container iframe { height: 250px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="nav-bar">
+            <a href="index.html">главная</a>
+            <a href="specialties.html">специальности</a>
+            <a href="history.html">история</a>
+            <a href="news.html">новости</a>
+            <a href="contacts.html">контакты</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="page-title">
+            <h1>контакты</h1>
+        </div>
+        <div class="contacts-grid">
+            <div class="contacts-info">
+                <h2>как нас найти</h2>
+                <p><strong>адрес:</strong> алтайский край, г. заринск, ул. ленина, д. 15</p>
+                <p><strong>телефон:</strong> +7 (38595) 2-22-43</p>
+                <p><strong>приёмная комиссия:</strong> +7 (38595) 2-22-44</p>
+                <p><strong>email:</strong> zpt@22edu.ru</p>
+                <p><strong>часы работы:</strong> пн-пт: 8:00 – 17:00</p>
+                <p><strong>как добраться:</strong> автобусы №1, 2, 5 до остановки «техникум»</p>
+            </div>
+            <div class="map-container">
+                <iframe src="https://yandex.ru/map-widget/v1/?ll=84.9178,53.7026&z=16&pt=84.9178,53.7026&whatshere%5Bpoint%5D=84.91635,53.70232&whatshere%5Bzoom%5D=17&mode=search&sll=84.91635,53.70232&text=%D0%B7%D0%B0%D1%80%D0%B8%D0%BD%D1%81%D0%BA%20%D1%83%D0%BB.%20%D0%BB%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2015" width="100%" height="360" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>контакты</h3>
+                <p><strong>телефон:</strong> +7 (38595) 2-22-43</p>
+                <p>+7 (38595) 2-22-44 (приёмная комиссия)</p>
+                <p style="margin-top: 15px;"><strong>email:</strong></p>
+                <p>zpt@22edu.ru — общие вопросы</p>
+                <p>priem@zpt22.ru — вопросы поступления</p>
+            </div>
+            <div class="footer-section">
+                <h3>адрес</h3>
+                <p>алтайский край, г. заринск, ул. ленина, д. 15</p>
+                <p><strong>часы работы:</strong> пн-пт: 8:00 – 17:00</p>
+                <p style="margin-top: 15px;"><strong>навигация:</strong></p>
+                <a href="index.html">главная</a>
+                <a href="specialties.html">специальности</a>
+                <a href="history.html">история</a>
+                <a href="news.html">новости</a>
+                <a href="contacts.html">контакты</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 заринский политехнический техникум. все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
